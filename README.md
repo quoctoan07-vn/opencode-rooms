@@ -624,69 +624,6 @@ operator, plan-gated spawn, one-task enforcement, completion evidence,
 heartbeat/liveness, worktree rollback, cost/token usage, archive cap/restore and
 cold discovery. Current result: **32 tests passed**.
 
-0.6.15 governance check in the running web console:
-
-```text
-room: plan-ui-demo  (require_plan: true)
-plan box: 1
-plan head: Plan / DRAFT / by lead
-approve button: 1
-after click: Plan / APPROVED / by lead / operator
-sendmsg: Plan approved.
-errors: []
-```
-
-0.6.1 worktree + usage live check:
-
-```text
-worktree: /root/.local/share/opencode/worktree/00ac12/rooms-plan-ui-demo-wt-bot-c8eb02
-room_status: wt-bot(...,alive,cost=0.0000,tok=1808,wt=rooms-plan-ui-demo-wt-bot-c8eb02)
-web bot card: Worktree: /root/.../rooms-plan-ui-demo-wt-bot-c8eb02
-              Usage: $0.0000 · 7.6k tok
-errors: []
-```
-
-0.6.4 worktree review + cleanup live check:
-
-```text
-room_worktree_list -> wt-bot(coder) branch=rooms-plan-ui-demo-wt-bot-c8eb02 dir=/root/...
-room_merge_preview -> preview=merge_... hash=dc4451... files=0 (no diff)
-room_merge_decide -> Merge preview merge_... is approved.
-room_worktree_remove -> Removed /root/.../rooms-plan-ui-demo-wt-bot-c8eb02.
-room_worktree_list -> (none)
-```
-
-0.6.6 model routing live check:
-
-```text
-room: routing-demo
-budget: cost=0.0000/∞ tokens=287/200000
-models: cheap=opencode/muse-ember-1.1-free
-        balanced=opencode/flint-v1.1-free
-        strong=opencode/hy4-flash-free
-        fallbacks=opencode/iceman-free
-```
-
-0.6.15 SSE live check:
-
-```text
-events requests: 2
-room detail requests before update: 2
-operator message -> UI update in 806 ms
-room detail requests after update: 2   (no polling fetch)
-errors: []
-```
-
-0.6.2 cold archive live check:
-
-```text
-room_archive({room}) -> Archived ... at 2026-12-13T14:17:02.666Z
-room_archive_list -> room_archive-demo_306174 archive-demo archived=...
-                     archive state 1.2 KB cap 128 MB maxRooms 100
-room_archive_restore -> Restored ... as closed
-room_reopen -> active again
-```
-
 Live smoke test on OpenCode 2.5.1 (a real `big-pickle` session):
 
 ```bash
@@ -711,7 +648,7 @@ The final room file contained:
 
 ```text
 parser2  role=reviewer  agent=plan  readOnly=true
-model=tokenrouter/deepseek/deepseek-v4.1-flash-1017-free
+model=deepseek/deepseek-v4.1-flash-1017
 prompt="You are parser2. Review only; ..."
 ```
 
