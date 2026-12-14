@@ -1,0 +1,39 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    {
+      "package": "/root/Project/opencode-rooms",
+      "options": {
+        "root": "/root/.local/share/opencode/rooms",
+        "maxBytes": 536870912,
+        "freeFloorBytes": 1073741824,
+        "roomMaxBytes": 67108864,
+        "maxRooms": 24,
+        "maxMessages": 1000,
+        "maxMessageBytes": 8192,
+        "maxPromptBytes": 16384,
+        "maxTasks": 200,
+        "idleRoomTtlDays": 7,
+        "closedRoomTtlDays": 7,
+        "archiveTtlDays": 30,
+        "maxArchived": 100,
+        "archiveMaxBytes": 134217728,
+        "budgetCostUsd": 0,
+        "budgetTokens": 0,
+        "memberBudgetCostUsd": 0,
+        "memberBudgetTokens": 0,
+        "maxMemoryEntries": 50,
+        "maxMemoryBytes": 65536,
+        "maxProjectMemoryEntries": 100,
+        "maxProjectMemoryBytes": 131072,
+        "maxTranscripts": 8,
+        "transcriptMaxBytes": 65536,
+        "maxTranscriptTotalBytes": 524288,
+        "web": true,
+        "webHost": "127.0.0.1",
+        "webPort": 43125,
+        "gcIntervalMs": 300000
+      }
+    }
+  ]
+}

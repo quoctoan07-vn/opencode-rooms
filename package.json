@@ -1,0 +1,47 @@
+{
+  "name": "opencode-rooms",
+  "version": "0.6.15",
+  "description": "Disk-safe rooms for OpenCode agent teams with macOS-style web console, screenshots/demo, add/delete bots, plan approval, chat/SSE, budgets, model tiers, worktrees/merge, telemetry, SQLite memory/transcripts, archive, MCP/IM bridge and auto-GC.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./rpc": "./src/rpc.js",
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "files": [
+    "index.js",
+    "src/",
+    "docs/",
+    "dist/",
+    "README.md",
+    "INSTALL.md",
+    "LICENSE",
+    "opencode.example.jsonc"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "build:gui": "vite build",
+    "check": "node --check index.js && node --check src/plugin.js && node --check src/service.js && node --check src/store.js && node --check src/disk.js && node --check src/util.js && node --check src/memory-db.js && node --check src/web.js && node --check src/web-page.js"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.5.0"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.5.1",
+    "solid-js": "^1.9.21",
+    "vite": "^8.4.2",
+    "vite-plugin-solid": "^2.11.17"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "multi-agent",
+    "agent-teams",
+    "disk-guard"
+  ],
+  "license": "MIT"
+}
